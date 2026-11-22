@@ -1,0 +1,21 @@
+<header class="header-content">
+  <h1>Developer Profile</h1>
+
+  @if (isLoggedIn()) {
+  <div class="user-greeting">
+    <img [src]="avatarUrl" alt="Фото Олексія" class="avatar">
+    <span>Вітаємо, {{ username() }}!</span>
+  </div>
+
+  <button (click)="logout()">Вийти</button>
+  }
+  @else {
+  <span></span>
+  <div class="auth-buttons">
+
+    <button (click)="login()">Увійти</button>
+    <button>Зареєструватися</button>
+  </div>
+  }
+
+</header>

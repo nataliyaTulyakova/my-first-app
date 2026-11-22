@@ -1,0 +1,96 @@
+.header-content {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
+
+  padding: 1.5rem;
+  background: #1e2858;
+  border-radius: 1rem;
+}
+
+.header-content h1 {
+  margin: 0;
+  color: white;
+  font-size: 1.4rem;
+  white-space: nowrap;
+}
+
+.user-greeting {
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  gap: 1rem;
+  color: white;
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+
+.user-greeting img.avatar {
+  width: 7.5rem;
+  height: 7.5rem;
+  min-width: 7.5rem;
+  min-height: 7.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  transform: none;
+}
+
+.header-content > button {
+  justify-self: end;
+}
+
+
+button {
+  padding: 0.7rem 1.3rem;
+  border: none;
+  border-radius: 0.5rem;
+
+  background: #3b82f6;
+  color: white;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563eb;
+}
+.auth-buttons {
+  display: flex;
+  justify-self: end;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.auth-buttons button {
+  margin: 0;
+  white-space: nowrap;
+}
+@media (max-width: 35rem) {
+  .header-content {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+  }
+
+  .header-content h1,
+  .user-greeting,
+  .header-content > button,
+  .auth-buttons {
+    justify-self: center;
+  }
+
+  .user-greeting {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .auth-buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,11 @@
+<div [class.content-disabled] ="!isOnline()" >
+<p>User Name: {{username()}}</p>
+<p>role: {{role()}}</p>
+<p>skills count: {{skillsCount()}}, doubled: {{doubling()}}</p>
+<img [src]="avatarUrl()" alt="Avatar" #avatarImg (error)="avatarImg.src='placeholder.png'">
+</div>
+<div>
+<button [disabled]="!isOnline()" (click)="switchToOffline()" [class.online]="isOnline()"
+    [class.offline]="!isOnline()">Надіслати повідомлення</button>
+<button (click)="toggleActive()"> Змінити статус </button>
+</div>
