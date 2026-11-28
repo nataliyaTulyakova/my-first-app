@@ -1,0 +1,30 @@
+<div class="order-container">
+
+  <h2>Відстеження замовлення</h2>
+
+  <div class="btn-status">
+    @for (status of statuses; track status.value) {
+    <button (click)="changeStatus(status.value)"  [class.active]="orderStatus() === status.value">
+      {{ status.label }}
+    </button>
+    }
+  </div>
+  <div class="status-indicator">
+    @switch (orderStatus()) {
+    @case ('pending') {
+    <p class="pending">Очікує підтвердження</p>
+    }
+    @case ('shipping') {
+    <p class="shipping">Замовлення в дорозі</p>
+    }
+    @case ('delivered') {
+    <p class="delivered">Замовлення доставлено!</p>
+    }
+    @case ('cancelled') {
+    <p class="cancelled">Замовлення скасовано</p>
+    }
+    }
+
+  </div>
+
+</div>

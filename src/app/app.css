@@ -73,6 +73,7 @@
 }
 
 /* Навігація */
+
 .menu ul {
   list-style: none;
   padding: 0;
@@ -85,22 +86,30 @@
 
 .menu a {
   display: block;
-  padding: 0.75rem 1rem;
-  border-radius: 0.6rem;
-
-  color: #475569;
-  font-weight: 600;
+  padding: 0.7rem 1rem;
   text-decoration: none;
-
+  color: #1e2858;
+  border-radius: 0.5rem;
   transition: background 0.2s, color 0.2s;
 }
-
 .menu a:hover,
 .menu a:focus-visible {
   background: #eff6ff;
   color: #2563eb;
   outline: none;
 }
+
+.menu a:hover {
+  background-color: #e0e7ff;
+}
+
+.menu a.active {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+
 
 /* Адаптивність */
 @media (min-width: 48rem) {
