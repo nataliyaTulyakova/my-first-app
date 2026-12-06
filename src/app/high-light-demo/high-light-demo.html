@@ -1,0 +1,46 @@
+<section class="highlight-demo">
+  <h2>Директива appHighlight</h2>
+  <p class="description">
+    Наведіть курсор на кожен блок, щоб побачити зміну кольору фону.
+  </p>
+
+  <div class="highlight-list">
+    <p appHighlight class="highlight-item">
+      <span class="number">01</span>
+      <span>
+        <strong>Колір за замовчуванням</strong>
+        <small>Наведіть курсор — фон стане жовтим</small>
+      </span>
+    </p>
+
+    <p appHighlight="lightblue" class="highlight-item">
+      <span class="number">02</span>
+      <span>
+        <strong>Блакитний колір</strong>
+        <small>Наведіть курсор — фон стане блакитним</small>
+      </span>
+    </p>
+
+    <p appHighlight="lightgreen" class="highlight-item">
+      <span class="number">03</span>
+      <span>
+        <strong>Зелений колір</strong>
+        <small>Наведіть курсор — фон стане зеленим</small>
+      </span>
+    </p>
+
+    <p [appHighlight]="bgcolor()" class="highlight-item">
+      <span class="number">04</span>
+      <span>
+        <strong>Колір із TypeScript</strong>
+        <small>Наведіть курсор — фон стане кольору, заданого у компоненті</small>
+      </span>
+    </p>
+  </div>
+  <hr>
+  <p class="footer-note">
+    <span class="info-icon">i</span>
+    Колір фону змінюється при наведенні курсора та відновлюється після його відведення.
+  </p>
+</section>
+

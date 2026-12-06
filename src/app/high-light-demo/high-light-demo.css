@@ -1,0 +1,95 @@
+:host {
+  display: block;
+  padding: 1.5rem;
+}
+.highlight-demo {
+  max-width: 650px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgb(30 41 59 / 8%);
+}
+h2 {
+  margin: 0 0 0.5rem;
+  color: #263568;
+  font-size: 1.5rem;
+}
+.description {
+  margin: 0 0 1.5rem;
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.highlight-list {
+  display: grid;
+  gap: 0.8rem;
+}
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  padding: 1rem 1.2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.highlight-item:hover {
+  border-color: #5269df;
+  transform: translateX(4px);
+}
+.number {
+  display: grid;
+  place-items: center;
+  flex: 0 0 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #e8ecff;
+  color: #4056c7;
+  font-weight: 700;
+}
+.highlight-item strong,
+.highlight-item small {
+  display: block;
+}
+.highlight-item strong {
+  margin-bottom: 0.3rem;
+  color: #263568;
+  font-size: 1rem;
+}
+.highlight-item small {
+  color: #64748b;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.footer-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin: 0;
+  color: #64748b;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.info-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e8ecff;
+  color: #4056c7;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, #5269df, #a5b4fc);
+  margin: 1.5rem 0;
+}
