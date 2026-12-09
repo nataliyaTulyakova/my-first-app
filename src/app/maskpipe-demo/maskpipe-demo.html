@@ -1,0 +1,44 @@
+<div class="container">
+
+  <h2>Приховування конфіденційної інформації</h2>
+
+  <!-- Номер банківської картки -->
+  <div class="form-group">
+    <label for="card">Номер банківської картки:</label>
+
+    <input
+      id="card"
+      type="text"
+      [(ngModel)]='cardNumber'
+      placeholder="Введіть номер картки"
+      maxlength="16"
+    />
+
+    @if (cardNumber()) {
+      <p class="result">
+        Замаскований номер:
+        <strong>{{ cardNumber() | maskinf }}</strong>
+      </p>
+    }
+  </div>
+
+  <!-- Номер телефону -->
+  <div class="form-group">
+    <label for="phone">Номер телефону:</label>
+
+    <input
+      id="phone"
+      type="tel"
+      [(ngModel)]="phoneNumber"
+      placeholder="Введіть номер телефону"
+    />
+
+    @if (phoneNumber()) {
+      <p class="result">
+        Замаскований номер:
+        <strong>{{ phoneNumber()| maskinf:2 }}</strong>
+      </p>
+    }
+  </div>
+
+</div>

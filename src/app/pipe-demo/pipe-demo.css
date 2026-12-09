@@ -1,0 +1,59 @@
+.truncate-demo {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #f8fafc;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+}
+
+.truncate-demo h2 {
+  color: #1e2858;
+  margin-bottom: 25px;
+}
+
+.example {
+  margin-bottom: 18px;
+  padding: 20px;
+  background: azure;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.example h3 {
+  margin: 0 0 12px;
+  color: #334155;
+  font-size: 1.05rem;
+}
+
+.example p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* Стилізація закінчення */
+.truncate-ending {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 3px 7px;
+  color: #4338ca;
+  background: #e0e7ff;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .truncate-demo {
+    padding: 14px;
+  }
+
+.truncate-demo h2 {
+    font-size: 1.4rem;
+  }
+
+  .example {
+    padding: 18px;
+  }
+}

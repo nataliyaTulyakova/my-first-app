@@ -1,0 +1,54 @@
+
+<div class="truncate-demo">
+
+  <h2>Демонстрація TruncatePipe</h2>
+
+  <!-- Приклад 1 -->
+  <div class="example">
+    <h3>1. Значення за замовчуванням</h3>
+
+    @let result1 = description() | truncate;
+
+    <p>
+      {{ result1.text }}
+      <span class="truncate-ending">{{ result1.ending }}</span>
+    </p>
+  </div>
+
+  <!-- Приклад 2 -->
+  <div class="example">
+    <h3>2. Власна максимальна довжина</h3>
+
+    @let result2 = description() | truncate:40;
+
+    <p>
+      {{ result2.text }}
+      <span class="truncate-ending">{{ result2.ending }}</span>
+    </p>
+  </div>
+
+  <!-- Приклад 3 -->
+  <div class="example">
+    <h3>3. Власний текст закінчення</h3>
+
+    @let result3 = description() | truncate:50:' [читати далі]';
+
+    <p>
+      {{ result3.text }}
+      <span class="truncate-ending">{{ result3.ending }}</span>
+    </p>
+  </div>
+
+  <!-- Приклад 4 -->
+  <div class="example">
+    <h3>4. Інший варіант закінчення</h3>
+
+    @let result4 = description() | truncate:70:' ... більше';
+
+    <p>
+      {{ result4.text }}
+      <span class="truncate-ending">{{ result4.ending }}</span>
+    </p>
+  </div>
+
+</div>
