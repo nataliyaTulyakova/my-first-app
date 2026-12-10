@@ -1,5 +1,5 @@
 
-<div class="truncate-demo">
+<div class="truncate-demo" (click)="handleClick($event)">
 
   <h2>Демонстрація TruncatePipe</h2>
 
@@ -7,48 +7,90 @@
   <div class="example">
     <h3>1. Значення за замовчуванням</h3>
 
-    @let result1 = description() | truncate;
-
-    <p>
-      {{ result1.text }}
-      <span class="truncate-ending">{{ result1.ending }}</span>
-    </p>
+    @if (expandedExamples().has(1)) {
+      <p>{{ description() }}</p>
+      <button class="truncate-ending" data-example="1">
+        Згорнути
+      </button>
+    } @else {
+      @let result1 = description() | truncate;
+      <p>
+        {{ result1.text }}
+        @if (result1.ending) {
+          <button class="truncate-ending" data-example="1">
+            {{ result1.ending }}
+          </button>
+        }
+      </p>
+    }
   </div>
 
   <!-- Приклад 2 -->
   <div class="example">
     <h3>2. Власна максимальна довжина</h3>
 
-    @let result2 = description() | truncate:40;
-
-    <p>
-      {{ result2.text }}
-      <span class="truncate-ending">{{ result2.ending }}</span>
-    </p>
+    @if (expandedExamples().has(2)) {
+      <p>{{ description() }}</p>
+      <button class="truncate-ending" data-example="2">
+        Згорнути
+      </button>
+    } @else {
+      @let result2 = description() | truncate:40;
+      <p>
+        {{ result2.text }}
+        @if (result2.ending) {
+          <button class="truncate-ending" data-example="2">
+            {{ result2.ending }}
+          </button>
+        }
+      </p>
+    }
   </div>
 
   <!-- Приклад 3 -->
   <div class="example">
     <h3>3. Власний текст закінчення</h3>
 
-    @let result3 = description() | truncate:50:' [читати далі]';
+    @if (expandedExamples().has(3)) {
+      <p>{{ description() }}</p>
+      <button class="truncate-ending" data-example="3">
+        Згорнути
+      </button>
+    } @else {
+      @let result3 = description() | truncate:50:' [читати далі]';
 
-    <p>
-      {{ result3.text }}
-      <span class="truncate-ending">{{ result3.ending }}</span>
-    </p>
+      <p>
+        {{ result3.text }}
+        @if (result3.ending) {
+          <button class="truncate-ending" data-example="3">
+            {{ result3.ending }}
+          </button>
+        }
+      </p>
+    }
   </div>
 
   <!-- Приклад 4 -->
   <div class="example">
     <h3>4. Інший варіант закінчення</h3>
 
-    @let result4 = description() | truncate:70:' ... більше';
+    @if (expandedExamples().has(4)) {
+      <p>{{ description() }}</p>
+      <button class="truncate-ending" data-example="4">
+        Згорнути
+      </button>
+    } @else {
+      @let result4 = description() | truncate:60:' ... більше';
 
-    <p>
-      {{ result4.text }}
-      <span class="truncate-ending">{{ result4.ending }}</span>
-    </p>
+      <p>
+        {{ result4.text }}
+        @if (result4.ending) {
+          <button class="truncate-ending" data-example="4">
+            {{ result4.ending }}
+          </button>
+        }
+      </p>
+    }
   </div>
 
 </div>
